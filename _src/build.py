@@ -11,6 +11,7 @@ ile aynı düzen.)
 Sayfa tipleri: anasayfa · 39 ilçe · 17 kullanım alanı · 6 rehber.
 """
 import html
+from w4_imza import imza_ic as _w4_ic, imza_tam as _w4_tam  # Web4Medya imzası tek kaynak
 import os
 import shutil
 import sys
@@ -377,7 +378,7 @@ def alt_bilgi():
     </div>
     <div class="falt">
       <span>© 2026 {e(S["ad"])} · Tüm hakları saklıdır.</span>
-      <span class="w4">Tasarım <a href="https://www.web4medya.com" target="_blank" rel="noopener">Web4Medya</a></span>
+      {_w4_tam('', False)}
     </div>
   </div>
 </footer>
